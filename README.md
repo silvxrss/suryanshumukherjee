@@ -1,0 +1,2 @@
+# suryanshumukherjee
+AI PRACTICAL
